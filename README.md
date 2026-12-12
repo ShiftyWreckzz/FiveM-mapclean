@@ -33,3 +33,7 @@ This avoids having to maintain a separate resource solely for streaming the modi
 **If you are unfamiliar with how streamed Scaleform files work, do not replace existing `minimap.gfx` files in other HUD resources.**
 
 Replacing this gfx can break existing HUD minimaps. Make sure you understand which resource is currently responsible for streaming your minimap Scaleform before making any changes.
+
+## Disclaimer
+
+This repo contains a modified `minimap.gfx` from Grand Theft Auto V. The original asset is the property of Rockstar Games / Take-Two Interactive. No license is granted. Shared for free, non-commercial use with FiveM.
